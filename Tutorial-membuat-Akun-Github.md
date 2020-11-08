@@ -25,17 +25,17 @@
 
 7.Selanjutnya anda akan diminta mengirim ulang email untuk verifikasi dari Github,setelah itu anda cek kotak email anda dan anda klik "verify email address".
 ![](https://1.bp.blogspot.com/-nonOivVdugk/X6gLltqPIKI/AAAAAAAAArg/y3gZbPY_IA0yixqJe97W9wZ1_jxob2lQQCLcBGAsYHQ/s1365/ss9.png)
-
+![](https://1.bp.blogspot.com/-Qn_goN8WrJk/X6gOIAIk5tI/AAAAAAAAAsM/qFzNLpERHR076pimlKah7ypxz6wIW8YtgCLcBGAsYHQ/s1365/ss10.png)
 
 
 8.Disini anda pilih option "create a repository" untuk membuat repository.
-
+![](https://1.bp.blogspot.com/-L3VvAASTAcQ/X6gMAd7M-TI/AAAAAAAAArw/kkjYOeYEvAQARrjwdvUnG_N6CA9zaYELgCLcBGAsYHQ/s1365/ss11.png)
 
 9.Lalu anda buat repository sesuai yang anda inginkan.
-
+![](https://1.bp.blogspot.com/-dufwkFz4OOM/X6gMY8aZ_2I/AAAAAAAAAr4/s_XCWNG0beEc-rJPntALIyDoKZuIe18dgCLcBGAsYHQ/s962/ss12.png)
 
 10.Selesai.
-
+![](https://1.bp.blogspot.com/-AsDgQ17nXiA/X6gMpeo9brI/AAAAAAAAAsA/GGvYWgaWhcc2bxmxXkg7zszDwQNfT5T-wCLcBGAsYHQ/s1365/ss13.png)
 
 
 
