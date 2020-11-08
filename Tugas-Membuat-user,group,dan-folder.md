@@ -20,24 +20,19 @@ Kelas : XI TKJ A
 
 -Masukkan command/perintah /sbin/groupadd namagroup.Perintah tersebut berlaku pada debian versi 10,untuk debian versi 9 sampai kebawah tidak perlu menambahkan /sbin/.
 
-https://1.bp.blogspot.com/-0BoM2E0oAbQ/X6e0cAeH5KI/AAAAAAAAApc/zJ3ffpkhMPkfzpGKVHVgwUtci3Rh5moqQCLcBGAsYHQ/s538/ss2.png
-
- 
-
+![](https://1.bp.blogspot.com/-0BoM2E0oAbQ/X6e0cAeH5KI/AAAAAAAAApc/zJ3ffpkhMPkfzpGKVHVgwUtci3Rh5moqQCLcBGAsYHQ/s538/ss2.png)
 ·       Membuat Folder/Direktori
 
 -Masukkan command/perintah mkdir namafolder.
 
-https://1.bp.blogspot.com/-aFdFZ8NgcJ0/X6e0lCKsU-I/AAAAAAAAApk/GVG108gWNsAuN_ww_lvUt6mfIDLzxQ3VgCLcBGAsYHQ/s436/ss3.png
-
+![](https://1.bp.blogspot.com/-aFdFZ8NgcJ0/X6e0lCKsU-I/AAAAAAAAApk/GVG108gWNsAuN_ww_lvUt6mfIDLzxQ3VgCLcBGAsYHQ/s436/ss3.png)
 
 
 
 ·       Memasukkan Folder kita sebagai home direktori
 
 -Ketik command/perintah /sbin/usermod -a namauser -d namafolder -G namagroup.Perintah tersebut berlaku pada debian versi 10,untuk debian versi 9 sampai kebawah tidak perlu menambahkan /sbin/.
-https://1.bp.blogspot.com/-4Q5559HnJdk/X6e0zKWrABI/AAAAAAAAApw/xGLIaXbonZIy95-KqyYIgZHqWtEV8jduQCLcBGAsYHQ/s738/ss4.png
-
+![](https://1.bp.blogspot.com/-4Q5559HnJdk/X6e0zKWrABI/AAAAAAAAApw/xGLIaXbonZIy95-KqyYIgZHqWtEV8jduQCLcBGAsYHQ/s738/ss4.png)
 
 
 
