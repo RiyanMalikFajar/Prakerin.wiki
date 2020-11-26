@@ -87,6 +87,7 @@ sudo iptables -A OUTPUT -p tcp --sport 80 -m conntrack --ctstate ESTABLISHED -j 
 
 
 6.Selanjutnya masuk ke folder apache dengan perintah "cd /etc/apache2" setelah itu tampilkan semua file dengan perintah "ls -lah".
+
 ![](https://1.bp.blogspot.com/-CZCspntoV7Q/X7_1PJWgPkI/AAAAAAAAA0c/dTrfX3VV_tQvHDz4CG38J13_svF7a5TiQCLcBGAsYHQ/s599/ss7.png)
 
 
