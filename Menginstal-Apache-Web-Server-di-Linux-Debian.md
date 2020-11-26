@@ -108,7 +108,7 @@ sudo iptables -A OUTPUT -p tcp --sport 80 -m conntrack --ctstate ESTABLISHED -j 
 
 
 
-8.Lalu tampilkan konten file dari suatu perintah di dalam halaman 000-default.conf dengan perintah "less default.conf".
+8.Lalu tampilkan konten file dari suatu perintah di dalam halaman 000-default.conf dengan perintah "less 000-default.conf".
 ![](https://1.bp.blogspot.com/-IYjh09uLgkA/X7_16dPBxGI/AAAAAAAAA0s/2zUlJyIscEUXcIRVNkaMzMPliWi1_pFjACLcBGAsYHQ/s750/ss9.png)
 
 
@@ -126,7 +126,7 @@ sudo iptables -A OUTPUT -p tcp --sport 80 -m conntrack --ctstate ESTABLISHED -j 
 
 
 
-9..Lalu tampilkan konten file dari suatu perintah di dalam halaman default-ssl.conf dengan perintah "less 000-default.conf".
+9..Lalu tampilkan konten file dari suatu perintah di dalam halaman default-ssl.conf dengan perintah "less default-ssl.conf".
 ![](https://1.bp.blogspot.com/-OLBHxRDtCwk/X7_2DNMMLaI/AAAAAAAAA0w/FbaSJB0zqjIdl9V5n5z4mD0WVQG8GjpFQCLcBGAsYHQ/s608/ss10.png)
 ![](https://1.bp.blogspot.com/-FAKle0WuDC0/X7_2O9xi3uI/AAAAAAAAA04/9vtRlWD4HlAIVE98npWvm0XM5AlqL0tqQCLcBGAsYHQ/s790/ss11.png)
 
