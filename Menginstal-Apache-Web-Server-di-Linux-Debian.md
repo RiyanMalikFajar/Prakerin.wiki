@@ -108,7 +108,7 @@ sudo iptables -A OUTPUT -p tcp --sport 80 -m conntrack --ctstate ESTABLISHED -j 
 
 
 
-8.Lalu tampilkan konten file dari suatu perintah di dalam halaman 000-default.conf dengan perintah "less 000-default.conf".
+8.Lalu tampilkan konten file dari suatu perintah di dalam halaman 000-default.conf dengan perintah "less default.conf".
 ![](https://1.bp.blogspot.com/-IYjh09uLgkA/X7_16dPBxGI/AAAAAAAAA0s/2zUlJyIscEUXcIRVNkaMzMPliWi1_pFjACLcBGAsYHQ/s750/ss9.png)
 
 
