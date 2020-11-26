@@ -1,4 +1,4 @@
-Membuat File di Repository Github
+
 1.Pertama yaitu membuat folder terlebih dahulu dengan perintah "mkdir",lalu masuk ke foldernya
 
 ![](https://1.bp.blogspot.com/-wcwKgETk3gI/X7_o4GAP3lI/AAAAAAAAAw0/yDAdOjRG548OjwFgu9sw_lQPjUZu-BI4wCLcBGAsYHQ/s493/ss1.png)
