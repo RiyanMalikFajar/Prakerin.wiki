@@ -70,24 +70,24 @@ Dalam kesempatan kali ini, kita akan langsung mencoba kedua rumus tersebut, cara
 
 
 6.  Untuk menghitung pajak, kita gunakan rumus hlookup seperti dibawah ini di sel H5 kemudian  tekan enter, tarik rumusnya sampai H9.
-![](https://1.bp.blogspot.com/-vuispWeH8og/YDlO-6qpx_I/AAAAAAAABGY/cGqFjvGo8lgq4CFvQ7EifXy9t1Vgyqa_gCLcBGAsYHQ/s664/ss10.png)
 
+![](https://1.bp.blogspot.com/-vuispWeH8og/YDlO-6qpx_I/AAAAAAAABGY/cGqFjvGo8lgq4CFvQ7EifXy9t1Vgyqa_gCLcBGAsYHQ/s664/ss10.png)
 ![](https://1.bp.blogspot.com/-QTHx2RWX68A/YDlPBo2QU4I/AAAAAAAABGc/M3m0TJy4EKQ0U_QunC1zB5O9KFXD1p3lwCLcBGAsYHQ/s673/ss11.png)
 
 
 
 
 7. Menghitung gaji bersih,  kita gunakan rumus SUM yaitu =SUM(G5-H5), masukan rumus pada I5 lalu tekan enter, kemudian kalian tarik sampai I9.
-![](https://1.bp.blogspot.com/-gIdTW_HFpks/YDlP-i38D9I/AAAAAAAABGo/D9ZBuV0SOTMqRxET7NRbYLFK-sw23f_eACLcBGAsYHQ/s683/SS12.png)
 
+![](https://1.bp.blogspot.com/-gIdTW_HFpks/YDlP-i38D9I/AAAAAAAABGo/D9ZBuV0SOTMqRxET7NRbYLFK-sw23f_eACLcBGAsYHQ/s683/SS12.png)
 ![](https://1.bp.blogspot.com/-9qhryG3ZBIY/YDlQApgsi_I/AAAAAAAABGs/KGDAZ6bICXgmuAM1wuZt0fjbEfm63fNHgCLcBGAsYHQ/s747/SS13.png)
 
 
 
 
 8.  Menghitung total, kita gunakan rumus SUM pada sel D10 yaitu =SUM(D5:D9) kemudian  tekan enter, setelah tarik sampai sel I10,
-![](https://1.bp.blogspot.com/-8YEIVYztL74/YDlSD39caYI/AAAAAAAABG0/virB7kgenEI7TAPJsiAyY3QE4cZS8-lYwCLcBGAsYHQ/s744/SS%2B14.png)
 
+![](https://1.bp.blogspot.com/-8YEIVYztL74/YDlSD39caYI/AAAAAAAABG0/virB7kgenEI7TAPJsiAyY3QE4cZS8-lYwCLcBGAsYHQ/s744/SS%2B14.png)
 ![](https://1.bp.blogspot.com/-jbbtCEcxwRQ/YDlSGJNHGzI/AAAAAAAABG4/Msx4YseeCSgwLUQTEf31qlAfdIhUyeQdgCLcBGAsYHQ/s872/SS15.png)
 
 
